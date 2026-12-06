@@ -508,6 +508,7 @@ Benchmarks are separated into direct self-improvement evaluations, frontier-lab 
 - [MLEvolve](https://github.com/InternScience/MLEvolve) - Self-evolving multi-agent framework for end-to-end machine-learning algorithm discovery using progressive search and experience-driven memory.
 - [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) - Open-source evolutionary coding agent inspired by AlphaEvolve-style program optimization.
 - [POET](https://github.com/uber-research/poet) - Reference implementation for co-evolving environments and their paired agents.
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 
 ## Blog Posts & Discussions
 
